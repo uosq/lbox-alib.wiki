@@ -77,3 +77,11 @@ end)
 ``selected_value`` the value that is currently selected (default: "")
 
 ``visible`` can be used to make it invisible and disabled
+
+## Functions
+```lua
+dropdown:render() -- renders the dropdown
+dropdown:is_mouse_inside() -- does some math to see if your cursor is inside the dropdown
+dropdown:click() -- clicks the dropdown... i don't know what to explain about it
+dropdown:destroy() -- makes the dropdown nil
+```
