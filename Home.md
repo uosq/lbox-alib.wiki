@@ -3,7 +3,7 @@
 
 You can find examples on how to use all the fun stuff on the right
 
-If you need a more 'complete' example, there is a example.lua file you can use to see how everything works together
+If you need a more 'complete' example, there is a [example.lua](https://github.com/uosq/lbox-alib/blob/main/example.lua) file you can use to see how everything works together
 
 ***
 
