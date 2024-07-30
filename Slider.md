@@ -83,3 +83,10 @@ end)
 ``value`` the current value (for example 30)
  
 ``visible`` disables and makes it invisible
+
+## Functions
+```lua
+slider:render() -- renders the slider
+slider:is_mouse_inside() -- does some math to see if your cursor is inside the slider
+slider:destroy() -- makes the button as nil
+```
