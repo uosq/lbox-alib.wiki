@@ -55,3 +55,10 @@ end)
 ``outline_thickness`` is the thickness of the outline (border)
 
 ``outline_color``  is the color of the outline (border)
+
+## Functions
+```lua
+window:render() -- renders the window but only it
+window:getchildren() -- returns all buttons,checkboxes, etc; that has this window as a parent
+window:destroy() -- makes the window be nil (i'm not sure if it works)
+```
