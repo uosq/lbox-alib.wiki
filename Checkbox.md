@@ -83,8 +83,8 @@ end)
 
 ## Functions
 ```lua
-checkbox:render() -- renders the button
-checkbox:is_mouse_inside() -- does some math to see if your cursor is inside the button
+checkbox:render() -- renders the checkbox
+checkbox:is_mouse_inside() -- does some math to see if your cursor is inside the checkbox
 checkbox:click() -- clicks the checkbox... i don't know what to explain about it
 checkbox:destroy() -- make the checkbox nil
 ```
