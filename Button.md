@@ -79,3 +79,11 @@ end)
 ``last_clicked_tick`` pls dont have this unless you know what you're doing
 
 ``visible`` if its visible (disables the button too)
+
+## Functions
+```lua
+button:render() -- renders the button
+button:is_mouse_inside() -- does some math to see if your cursor is inside the button
+button:click() -- clicks the button... i don't know what to explain about it
+button:destroy() -- makes the button as nil
+```
