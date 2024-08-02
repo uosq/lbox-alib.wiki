@@ -1,26 +1,26 @@
-A 'dropdown' is basically a ``table`` that you can click
+A 'combobox' is basically a ``table`` that you can click
 # How to use
 ```lua
-local dropdown = alib.dropdown:create(
+local combobox = alib.combobox:create(
     name,
     parent,
     x, y, width, height, outline thickness,
-    dropdown theme,
+    combobox theme,
     values theme,
     values
 )
 ```
 ## Example
-```lua
-local dropdown_theme = alib.theme:new()
+```luaa
+local combobox_theme = alib.theme:new()
 local values_theme = alib.theme:new()
 -- honestly you can use the same theme for both if you want
-local dropdown = alib.dropdown:create(
+local combobox = alib.combobox:create(
     'ddrop',
     window,
     40, 250, 100, 20,
     0,
-    dropdown_theme,
+    combobox_theme,
     values_theme,
     {"hi mom","hi dad"}
 )
@@ -29,12 +29,12 @@ local dropdown = alib.dropdown:create(
 ## How to render (using the example above)
 You can use :render() to render it once like this
 ```lua
-dropdown:render()
+combobox:render()
 ```
 or use a callback to something like Draw
 ```lua
 callbacks.Register("Draw","something", function()
-    dropdown:render()
+    combobox:render()
 end)
 ```
 ## Properties
@@ -62,7 +62,7 @@ end)
 
 ``can_click`` pls dont change this :(
 
-``values`` a table that contains the contents of the dropdown when clicked
+``values`` a table that contains the contents of the combobox when clicked
 
 ``parent`` the window above it
 
@@ -80,8 +80,8 @@ end)
 
 ## Functions
 ```lua
-dropdown:render() -- renders the dropdown
-dropdown:is_mouse_inside() -- does some math to see if your cursor is inside the dropdown
-dropdown:click() -- clicks the dropdown... i don't know what to explain about it
-dropdown:destroy() -- makes the dropdown nil
+combobox:render() -- renders the combobox
+combobox:is_mouse_inside() -- does some math to see if your cursor is inside the combobox
+combobox:click() -- clicks the combobox... i don't know what to explain about it
+combobox:destroy() -- makes the combobox nil
 ```
