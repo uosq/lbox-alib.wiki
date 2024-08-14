@@ -2,10 +2,21 @@ As you may have seen or not, every button, window, checkbox, dropdown and slider
 
 It's very simple how you can make a new theme
 
+
+For v0.35+:
+```lua
+local my_awesome_theme = alib.theme("TF2 BUILD", 12, alib.rgb(65,65,65,255), alib.rgb(123,211,40,255), alib.rgb(255,255,255,255), alib.rgb(100,255,100,255), 2)
+```
+
+***
+
+This applies only to 0.33 and below!! VVV
+
 ```lua
 local my_awesome_theme = alib.theme:new()
 ```
-You CAN if you want dont give it any arguments and it will create a 'default' theme, but It's honestly pretty ugly the default (xd)
+
+You **COULD** if you want dont give it any arguments and it will create a 'default' theme
 
 So let's spice it up a bit :)
 
