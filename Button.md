@@ -2,14 +2,13 @@ A 'button' is a button. You click it and something happens, there's not much to 
 
 # How to use
 ```lua
-local theme = alib.theme:new()
+local theme = alib.theme("TF2 BUILD", 12, alib.rgb(65,65,65,255), alib.rgb(123,211,40,255), alib.rgb(255,255,255,255), alib.rgb(100,255,100,255), 2)
 
-local button = alib.button:create(
+local button = alib.button.create(
     'button name',
     'text',
     x, y, width, height,
     theme,
-    outline thickness,
     some_window,
     function()
         -- code goes here
@@ -19,13 +18,12 @@ local button = alib.button:create(
 
 ## Example
 ```lua
-local theme = alib.theme:new()
-local button = alib.button:create(
+local theme = alib.theme("TF2 BUILD", 12, alib.rgb(65,65,65,255), alib.rgb(123,211,40,255), alib.rgb(255,255,255,255), alib.rgb(100,255,100,255), 2)
+local button = alib.button.create(
     'button',
     'text',
     10,50,100,40,
     theme,
-    1,
     window,
     function(this)
         print("Hello, world!")
@@ -34,14 +32,14 @@ local button = alib.button:create(
 ```
 
 ## How to render (using example above)
-You can render it once with ``:render()`` like this
+You can render it once with ``alib.button.render()`` like this
 ```lua
-button:render()
+alib.button.render(button)
 ```
 or inside a callback
 ```lua
 callbacks.Register("Draw","something",function()
-    button:render()
+    alib.button.render(button)
 end)
 ```
 
@@ -56,15 +54,7 @@ end)
 
 ``height`` is the vertical size
 
-``bg_color`` is the background color
-
-``sel_color`` is the color when your mouse hovers above it
-
-``outline_thickness`` is the thickness of the outline (border)
-
-``outline_color`` is the color of the outline (border)
-
-``can_click`` pls dont change this, makes the dropdown work correctly
+``theme`` is the theme (colors, font, font size)
 
 ``text`` is the text displayed on the center of the button
 
@@ -74,16 +64,7 @@ end)
 
 ``text_color`` the color of the text
 
-``on_click`` a function that is called when the button is clicked with ``:clicked()`` or ``on_click() ``
-
-``last_clicked_tick`` pls dont have this unless you know what you're doing
-
-``visible`` if its visible (disables the button too)
-
 ## Functions
 ```lua
-button:render() -- renders the button
-button:is_mouse_inside() -- does some math to see if your cursor is inside the button
-button:click() -- clicks the button... i don't know what to explain about it
-button:destroy() -- makes the button as nil
+button.click() -- clicks the button... i don't know what to explain about it
 ```
