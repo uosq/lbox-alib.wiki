@@ -53,5 +53,5 @@ end)
 ## Functions
 ```lua
 alib.window.render(window) -- renders the window but only it
-alib.window.getchildren() -- returns all buttons,checkboxes, etc; that has this window as a parent
+alib.window.getchildren(window) -- returns all buttons,checkboxes, etc; that has this window as a parent
 ```
