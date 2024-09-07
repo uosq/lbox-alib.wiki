@@ -16,6 +16,8 @@ alib create window {name = "main window", width = 800, height = 600, x = 10, y =
 
 You can use ```alib help``` to get info on how to use ```alib create``` for the object type
 
+You can use ```alib help all``` to get all the object types it can use
+
 example:
 
 ```
